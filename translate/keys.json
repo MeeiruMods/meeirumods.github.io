@@ -1,0 +1,44 @@
+{
+ "pingo": {
+  "salt": "mJROEegwGrASp33PraCn7Q==",
+  "it": 200000,
+  "entries": [
+   {
+    "iv": "mRHMdLKyvzsees70",
+    "w": "Sg6qx00rIb6h7u6ByQaA/vnXaL6Xynj5ahNUMVyifvR27HcuAMspUrpF+gLi5ZOlvtW33JIGLuCx28DeHkKde6u3UQAxpdg3JOxlj4JyDTF/F5XC",
+    "label": "owner (Meru)"
+   },
+   {
+    "iv": "4rpRtM8EQaqd/5uU",
+    "w": "WcGsNfVNICxOmQmiZp23xoznL7rB+g6cksSu2QbORSt2AeL8ns/wC+y0QljmELVvrpYrHFSI6trJD6JOX3JZIdFTVdcBACMnEhRntNmXoUdGqrq2WxNvfiHEfPPKbG/dzLhoj/VUuax6WPWJpjchhUKTNaq41CI=",
+    "label": "ja · Omoto"
+   }
+  ]
+ },
+ "desire": {
+  "salt": "MFAW0+oN26+DOan9EUDkXg==",
+  "it": 200000,
+  "entries": [
+   {
+    "iv": "drenZ9sG0gLG6JGh",
+    "w": "Llbb+y62JPlweQZak8zXBDIBR/mPhXAVvWa4ms6VbHGWgopn9OQ/l2Gl/nRuGPm/mcYgWfn0GnlJBIgpWUjRyiDBkcxpBaYZaDbIN6pSww4Qh7av",
+    "label": "owner (Meru)"
+   },
+   {
+    "iv": "XbUP2AEGBqLRwSfY",
+    "w": "SYERIGj/ST+Y6rVTwSbiIjSgGmMFxWILacrI8lRVgPoiQTuqXD/XEgTncC+0cuopdWmViyEolaWK6a/Rzu1Glm+Q0T2CnXkq+/T8WLJ2lC6uXPvf3QMlcorV7gmqlN/dGHVoAeLKVBNQNKiSINJwCxb+w3Ckmx0=",
+    "label": "ja · Omoto"
+   },
+   {
+    "iv": "r/kZYUjvCgnk2jt3",
+    "w": "4UxLIbXVUWJknwjoafZCIftim/Mu73xPurNJshUB05x7cc89KFSO6nnqLEsXieRetXGIMgLKDj/0m+YOxd2Q2kkjt5fXSlKK1ilIIBleoRwqnHYyleUPGZ5w4OrmcZBMYBWgobTL51UzmpBHo7kHfVpPurU=",
+    "label": "ru · Rin"
+   },
+   {
+    "iv": "gqerleFHbZcChLW2",
+    "w": "FM6syAfrJDQHSlTNz13bPVEbiXuLRsBxIvxyhYq5Prk40QBwjrzoFz68qmiO0OhOsbgI2RgfaHL+NqMe7S8ain/Mp0v2iHrweD0NJ/OcVCWdtTlclfhJHtq/8xAqprfD/TJezJraY6TYaicXY9I026yzqGsINaLb",
+    "label": "de · Kýzanó"
+   }
+  ]
+ }
+}
